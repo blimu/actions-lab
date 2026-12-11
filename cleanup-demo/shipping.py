@@ -2,7 +2,7 @@
 import math
 
 def calculate_shipping(order_total,remote_area=False):
-    fee=0 if order_total>=50000 else 3000
+    shipping_fee=0 if order_total>=50000 else 3000
     if remote_area:
-        fee+=3000
-    return fee
+        shipping_fee+=3000
+    return shipping_fee
